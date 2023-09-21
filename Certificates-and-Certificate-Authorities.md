@@ -12,7 +12,7 @@
 
 * CA goes back and forth between web whether happy or not
 
-* Process: client hello, server key,
+* Process: client hello, server key
 
 * Certificate Revocation List (CRL): The Certificate Authority (CA) publishes a list with the certificates it has revoked. Clients check that website to verify that the cert is still valid. Must parse the full list (can be 1000’s) to see if the certificate is revoked. Clear text so can be edited
 
